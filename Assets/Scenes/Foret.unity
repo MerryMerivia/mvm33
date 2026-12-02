@@ -541065,7 +541065,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NightManager
   nightMaterial: {fileID: 2100000, guid: b760d7d1527911b45b9bd83935dbbc45, type: 2}
   color: {r: 0, g: 0, b: 0, a: 0}
-  timeBeforeNight: 30
+  timeBeforeNight: 120
   nightMask: {fileID: 1462451954}
 --- !u!4 &1185276849
 Transform:
@@ -798545,26 +798545,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2895584025460756489, guid: 8a14608282c129841af2e963b46f2658, type: 3}
-      propertyPath: jumpClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 1cb8fb8f7646d584ba3d168af82f0c81, type: 3}
-    - target: {fileID: 2895584025460756489, guid: 8a14608282c129841af2e963b46f2658, type: 3}
-      propertyPath: rollClip
-      value: 
-      objectReference: {fileID: 8300000, guid: e3d8b69087fe9934a8dd852cc613c1cf, type: 3}
-    - target: {fileID: 2895584025460756489, guid: 8a14608282c129841af2e963b46f2658, type: 3}
-      propertyPath: attackClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 7755c5ae4a76bf6489ab4dbcbe72ffc0, type: 3}
-    - target: {fileID: 2895584025460756489, guid: 8a14608282c129841af2e963b46f2658, type: 3}
-      propertyPath: dodoJingle
-      value: 
-      objectReference: {fileID: 8300000, guid: 348349b9369a05646a821823d880a397, type: 3}
-    - target: {fileID: 2895584025460756489, guid: 8a14608282c129841af2e963b46f2658, type: 3}
-      propertyPath: upgradeJingle
-      value: 
-      objectReference: {fileID: 8300000, guid: df47ca7821b7f554084fe62926b1e178, type: 3}
     - target: {fileID: 5812966869182889972, guid: 8a14608282c129841af2e963b46f2658, type: 3}
       propertyPath: m_LocalPosition.x
       value: 11.44

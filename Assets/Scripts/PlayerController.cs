@@ -110,6 +110,10 @@ public class PlayerController : MonoBehaviour
 
     private AudioManager audioManager;
 
+    [Header("Damage")]
+
+    [SerializeField] Collider2D baseAttackCollider;
+
     void Awake()
     {
         Application.targetFrameRate = 60;
